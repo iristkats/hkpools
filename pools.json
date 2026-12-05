@@ -3386,16 +3386,6 @@
    ],
    "closures": [
     {
-     "start": "2026-12-05T07:30",
-     "end": "2026-12-05T21:30",
-     "facilities": "All Indoor Facilities (including Main Pool (1.2M), Main Pool (2M), Spectator stand)",
-     "reason": "Competition",
-     "targets": [
-      "main-pool",
-      "main-pool-2"
-     ]
-    },
-    {
      "start": "2026-12-06T07:30",
      "end": "2026-12-06T21:30",
      "facilities": "All Indoor Facilities (including Main Pool (1.2M), Main Pool (2M), Spectator stand)",
