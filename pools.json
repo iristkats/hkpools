@@ -1,5 +1,5 @@
 {
- "snapshot_date": "2026-12-04",
+ "snapshot_date": "2026-12-05",
  "source": "LCSD Swimming.do pages + data.gov.hk facility-swimming-pools.json",
  "season": {
   "summer": "April - October",
@@ -3479,17 +3479,7 @@
      "targets": null
     }
    ],
-   "closures": [
-    {
-     "start": "2026-12-04T19:50",
-     "end": "2026-12-05T06:30",
-     "facilities": "Training Pool",
-     "reason": "Contamination of Pool Water",
-     "targets": [
-      "indoor-training-pool"
-     ]
-    }
-   ],
+   "closures": [],
    "url": "https://www.lcsd.gov.hk/clpss/en/webApp/Swimming.do?swpId=41",
    "id": "ping-shan-tin-shui-wai-swimming-pool",
    "session_days": null,
