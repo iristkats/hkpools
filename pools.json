@@ -1,5 +1,5 @@
 {
- "snapshot_date": "2026-12-06",
+ "snapshot_date": "2026-12-07",
  "source": "LCSD Swimming.do pages + data.gov.hk facility-swimming-pools.json",
  "season": {
   "summer": "April - October",
@@ -3365,7 +3365,68 @@
      ]
     }
    ],
-   "closures": [],
+   "closures": [
+    {
+     "start": "2027-01-06T07:30",
+     "end": "2027-01-06T16:00",
+     "facilities": "All Indoor Facilities (including Main Pool (1.2M), Main Pool (2M), Spectator stand)",
+     "reason": "School Swimming Gala",
+     "targets": [
+      "main-pool",
+      "main-pool-2"
+     ]
+    },
+    {
+     "start": "2027-01-09T07:30",
+     "end": "2027-01-09T21:30",
+     "facilities": "All Indoor Facilities (including Main Pool (1.2M), Main Pool (2M), Spectator stand)",
+     "reason": "Competition",
+     "targets": [
+      "main-pool",
+      "main-pool-2"
+     ]
+    },
+    {
+     "start": "2027-01-17T07:30",
+     "end": "2027-01-17T21:30",
+     "facilities": "All Indoor Facilities (including Main Pool (1.2M), Main Pool (2M), Spectator stand)",
+     "reason": "Competition",
+     "targets": [
+      "main-pool",
+      "main-pool-2"
+     ]
+    },
+    {
+     "start": "2027-01-20T07:30",
+     "end": "2027-01-20T16:00",
+     "facilities": "All Indoor Facilities (including Main Pool (1.2M), Main Pool (2M), Spectator stand)",
+     "reason": "School Swimming Gala",
+     "targets": [
+      "main-pool",
+      "main-pool-2"
+     ]
+    },
+    {
+     "start": "2027-01-23T07:30",
+     "end": "2027-01-23T21:30",
+     "facilities": "All Indoor Facilities (including Main Pool (1.2M), Main Pool (2M), Spectator stand)",
+     "reason": "Competition",
+     "targets": [
+      "main-pool",
+      "main-pool-2"
+     ]
+    },
+    {
+     "start": "2027-01-24T07:30",
+     "end": "2027-01-24T21:30",
+     "facilities": "All Indoor Facilities (including Main Pool (1.2M), Main Pool (2M), Spectator stand)",
+     "reason": "Competition",
+     "targets": [
+      "main-pool",
+      "main-pool-2"
+     ]
+    }
+   ],
    "url": "https://www.lcsd.gov.hk/clpss/en/webApp/Swimming.do?swpId=25",
    "id": "shing-mun-valley-swimming-pool",
    "session_days": null,
