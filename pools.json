@@ -120,15 +120,6 @@
    ],
    "closures": [
     {
-     "start": "2026-12-09T18:00",
-     "end": "2026-12-09T22:00",
-     "facilities": "Multi-purpose Pool",
-     "reason": "Training",
-     "targets": [
-      "multi-purpose-pool"
-     ]
-    },
-    {
      "start": "2026-12-10T07:30",
      "end": "2026-12-10T14:00",
      "facilities": "Main Pool , Multi-purpose Pool",
@@ -752,15 +743,15 @@
    ],
    "maintenance": [
     {
-     "label": "From 2 May to 26 July",
+     "label": "From 17 April to 6 June",
      "range": [
       [
-       5,
-       2
+       4,
+       17
       ],
       [
-       7,
-       26
+       6,
+       6
       ]
      ],
      "scope": "venue",
