@@ -1,5 +1,5 @@
 {
- "snapshot_date": "2026-12-09",
+ "snapshot_date": "2026-12-10",
  "source": "LCSD Swimming.do pages + data.gov.hk facility-swimming-pools.json",
  "season": {
   "summer": "April - October",
@@ -119,16 +119,6 @@
     }
    ],
    "closures": [
-    {
-     "start": "2026-12-10T07:30",
-     "end": "2026-12-10T14:00",
-     "facilities": "Main Pool , Multi-purpose Pool",
-     "reason": "School Swimming Gala",
-     "targets": [
-      "main-pool",
-      "multi-purpose-pool"
-     ]
-    },
     {
      "start": "2026-12-11T07:30",
      "end": "2026-12-11T15:00",
