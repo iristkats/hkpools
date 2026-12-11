@@ -120,6 +120,15 @@
    ],
    "closures": [
     {
+     "start": "2026-12-12T06:30",
+     "end": "2026-12-12T07:00",
+     "facilities": "Multi-purpose Pool",
+     "reason": "Insufficient Lifeguard",
+     "targets": [
+      "multi-purpose-pool"
+     ]
+    },
+    {
      "start": "2026-12-13T06:30",
      "end": "2026-12-13T22:00",
      "facilities": "Main Pool , Multi-purpose Pool",
