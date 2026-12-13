@@ -1,5 +1,5 @@
 {
- "snapshot_date": "2026-12-12",
+ "snapshot_date": "2026-12-13",
  "source": "LCSD Swimming.do pages + data.gov.hk facility-swimming-pools.json",
  "season": {
   "summer": "April - October",
@@ -4451,7 +4451,18 @@
      ]
     }
    ],
-   "closures": [],
+   "closures": [
+    {
+     "start": "2026-12-13T16:35",
+     "end": "2026-12-13T19:35",
+     "facilities": "Training Pool, Leisure Pool No.1",
+     "reason": "Contamination of Pool Water",
+     "targets": [
+      "leisure-pool-1",
+      "training-pool"
+     ]
+    }
+   ],
    "url": "https://www.lcsd.gov.hk/clpss/en/webApp/Swimming.do?swpId=16",
    "id": "hammer-hill-road-swimming-pool",
    "session_days": null,
@@ -4794,7 +4805,107 @@
      ]
     }
    ],
-   "closures": [],
+   "closures": [
+    {
+     "start": "2027-01-16T07:30",
+     "end": "2027-01-16T18:00",
+     "facilities": "Main Pool",
+     "reason": "Competition",
+     "targets": [
+      "main-pool"
+     ]
+    },
+    {
+     "start": "2027-01-23T07:30",
+     "end": "2027-01-23T18:00",
+     "facilities": "Main Pool",
+     "reason": "Competition",
+     "targets": [
+      "main-pool"
+     ]
+    },
+    {
+     "start": "2027-02-26T07:30",
+     "end": "2027-02-26T19:00",
+     "facilities": "Main Pool",
+     "reason": "School Swimming Gala",
+     "targets": [
+      "main-pool"
+     ]
+    },
+    {
+     "start": "2027-03-23T07:30",
+     "end": "2027-03-23T16:00",
+     "facilities": "Main Pool",
+     "reason": "School Swimming Gala",
+     "targets": [
+      "main-pool"
+     ]
+    },
+    {
+     "start": "2027-06-11T07:30",
+     "end": "2027-06-11T18:00",
+     "facilities": "Main Pool",
+     "reason": "School Swimming Gala",
+     "targets": [
+      "main-pool"
+     ]
+    },
+    {
+     "start": "2027-06-16T07:30",
+     "end": "2027-06-16T15:00",
+     "facilities": "Main Pool",
+     "reason": "School Swimming Gala",
+     "targets": [
+      "main-pool"
+     ]
+    },
+    {
+     "start": "2027-06-25T07:30",
+     "end": "2027-06-25T17:00",
+     "facilities": "Main Pool",
+     "reason": "School Swimming Gala",
+     "targets": [
+      "main-pool"
+     ]
+    },
+    {
+     "start": "2027-06-30T07:30",
+     "end": "2027-06-30T15:00",
+     "facilities": "Main Pool",
+     "reason": "School Swimming Gala",
+     "targets": [
+      "main-pool"
+     ]
+    },
+    {
+     "start": "2027-08-21T07:30",
+     "end": "2027-08-21T22:00",
+     "facilities": "Main Pool",
+     "reason": "Competition",
+     "targets": [
+      "main-pool"
+     ]
+    },
+    {
+     "start": "2027-09-04T07:30",
+     "end": "2027-09-04T22:00",
+     "facilities": "Main Pool",
+     "reason": "Competition",
+     "targets": [
+      "main-pool"
+     ]
+    },
+    {
+     "start": "2027-09-18T07:30",
+     "end": "2027-09-18T22:00",
+     "facilities": "Main Pool",
+     "reason": "Competition",
+     "targets": [
+      "main-pool"
+     ]
+    }
+   ],
    "url": "https://www.lcsd.gov.hk/clpss/en/webApp/Swimming.do?swpId=14",
    "id": "kowloon-tsai-swimming-pool",
    "session_days": null,
