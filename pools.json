@@ -120,16 +120,6 @@
    ],
    "closures": [
     {
-     "start": "2026-12-13T06:30",
-     "end": "2026-12-13T22:00",
-     "facilities": "Main Pool , Multi-purpose Pool",
-     "reason": "Competition",
-     "targets": [
-      "main-pool",
-      "multi-purpose-pool"
-     ]
-    },
-    {
      "start": "2026-12-14T18:00",
      "end": "2026-12-14T22:00",
      "facilities": "Multi-purpose Pool",
@@ -4451,18 +4441,7 @@
      ]
     }
    ],
-   "closures": [
-    {
-     "start": "2026-12-13T16:35",
-     "end": "2026-12-13T19:35",
-     "facilities": "Training Pool, Leisure Pool No.1",
-     "reason": "Contamination of Pool Water",
-     "targets": [
-      "leisure-pool-1",
-      "training-pool"
-     ]
-    }
-   ],
+   "closures": [],
    "url": "https://www.lcsd.gov.hk/clpss/en/webApp/Swimming.do?swpId=16",
    "id": "hammer-hill-road-swimming-pool",
    "session_days": null,
@@ -7179,18 +7158,7 @@
      "targets": null
     }
    ],
-   "closures": [
-    {
-     "start": "2026-12-13T07:30",
-     "end": "2026-12-13T20:00",
-     "facilities": "Main Pool , Training Pool , Spectator Stand",
-     "reason": "Competition",
-     "targets": [
-      "main-pool",
-      "training-pool"
-     ]
-    }
-   ],
+   "closures": [],
    "url": "https://www.lcsd.gov.hk/clpss/en/webApp/Swimming.do?swpId=40",
    "id": "sun-yat-sen-memorial-park-swimming-pool",
    "session_days": null,
