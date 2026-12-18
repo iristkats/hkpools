@@ -120,16 +120,6 @@
    ],
    "closures": [
     {
-     "start": "2026-12-18T07:30",
-     "end": "2026-12-18T17:00",
-     "facilities": "Main Pool , Multi-purpose Pool",
-     "reason": "School Swimming Gala",
-     "targets": [
-      "main-pool",
-      "multi-purpose-pool"
-     ]
-    },
-    {
      "start": "2026-12-19T11:00",
      "end": "2026-12-19T22:00",
      "facilities": "Main Pool , Multi-purpose Pool",
@@ -962,15 +952,6 @@
     }
    ],
    "closures": [
-    {
-     "start": "2026-12-18T07:30",
-     "end": "2026-12-18T14:00",
-     "facilities": "Main pool",
-     "reason": "School Swimming Gala",
-     "targets": [
-      "main-pool"
-     ]
-    },
     {
      "start": "2026-12-28T07:30",
      "end": "2026-12-28T16:00",
