@@ -1,5 +1,5 @@
 {
- "snapshot_date": "2026-12-18",
+ "snapshot_date": "2026-12-19",
  "source": "LCSD Swimming.do pages + data.gov.hk facility-swimming-pools.json",
  "season": {
   "summer": "April - October",
@@ -5518,15 +5518,6 @@
     }
    ],
    "closures": [
-    {
-     "start": "2026-12-18T07:00",
-     "end": "2026-12-18T22:00",
-     "facilities": "Diving Pool",
-     "reason": "Competition",
-     "targets": [
-      "diving-pool"
-     ]
-    },
     {
      "start": "2026-12-19T07:00",
      "end": "2026-12-19T22:00",
