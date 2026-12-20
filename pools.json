@@ -1,5 +1,5 @@
 {
- "snapshot_date": "2026-12-19",
+ "snapshot_date": "2026-12-20",
  "source": "LCSD Swimming.do pages + data.gov.hk facility-swimming-pools.json",
  "season": {
   "summer": "April - October",
@@ -119,16 +119,6 @@
     }
    ],
    "closures": [
-    {
-     "start": "2026-12-19T11:00",
-     "end": "2026-12-19T22:00",
-     "facilities": "Main Pool , Multi-purpose Pool",
-     "reason": "Competition",
-     "targets": [
-      "main-pool",
-      "multi-purpose-pool"
-     ]
-    },
     {
      "start": "2026-12-20T06:30",
      "end": "2026-12-20T22:00",
@@ -5519,15 +5509,6 @@
    ],
    "closures": [
     {
-     "start": "2026-12-19T07:00",
-     "end": "2026-12-19T22:00",
-     "facilities": "Diving Pool",
-     "reason": "Competition",
-     "targets": [
-      "diving-pool"
-     ]
-    },
-    {
      "start": "2026-12-20T07:00",
      "end": "2026-12-20T22:00",
      "facilities": "Diving Pool",
@@ -6374,7 +6355,17 @@
      ]
     }
    ],
-   "closures": [],
+   "closures": [
+    {
+     "start": "2026-12-20T10:00",
+     "end": "2026-12-20T13:45",
+     "facilities": "Main Pool",
+     "reason": "Insufficient Lifeguard",
+     "targets": [
+      "main-pool"
+     ]
+    }
+   ],
    "url": "https://www.lcsd.gov.hk/clpss/en/webApp/Swimming.do?swpId=8",
    "id": "lai-chi-kok-park-swimming-pool",
    "session_days": null,
