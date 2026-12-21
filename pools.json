@@ -120,15 +120,6 @@
    ],
    "closures": [
     {
-     "start": "2026-12-21T18:00",
-     "end": "2026-12-21T22:00",
-     "facilities": "Multi-purpose Pool",
-     "reason": "Training",
-     "targets": [
-      "multi-purpose-pool"
-     ]
-    },
-    {
      "start": "2026-12-23T18:00",
      "end": "2026-12-23T22:00",
      "facilities": "Multi-purpose Pool",
