@@ -1,5 +1,5 @@
 {
- "snapshot_date": "2026-12-22",
+ "snapshot_date": "2026-12-23",
  "source": "LCSD Swimming.do pages + data.gov.hk facility-swimming-pools.json",
  "season": {
   "summer": "April - October",
@@ -143,6 +143,158 @@
      "facilities": "Multi-purpose Pool",
      "reason": "Training",
      "targets": [
+      "multi-purpose-pool"
+     ]
+    },
+    {
+     "start": "2027-01-04T18:00",
+     "end": "2027-01-04T22:00",
+     "facilities": "Multi-purpose Pool",
+     "reason": "Training",
+     "targets": [
+      "multi-purpose-pool"
+     ]
+    },
+    {
+     "start": "2027-01-06T18:00",
+     "end": "2027-01-06T22:00",
+     "facilities": "Multi-purpose Pool",
+     "reason": "Training",
+     "targets": [
+      "multi-purpose-pool"
+     ]
+    },
+    {
+     "start": "2027-01-07T07:30",
+     "end": "2027-01-07T17:00",
+     "facilities": "Main Pool , Multi-purpose Pool",
+     "reason": "School Swimming Gala",
+     "targets": [
+      "main-pool",
+      "multi-purpose-pool"
+     ]
+    },
+    {
+     "start": "2027-01-10T06:30",
+     "end": "2027-01-10T22:00",
+     "facilities": "Main Pool , Multi-purpose Pool",
+     "reason": "Competition",
+     "targets": [
+      "main-pool",
+      "multi-purpose-pool"
+     ]
+    },
+    {
+     "start": "2027-01-11T18:00",
+     "end": "2027-01-11T22:00",
+     "facilities": "Multi-purpose Pool",
+     "reason": "Training",
+     "targets": [
+      "multi-purpose-pool"
+     ]
+    },
+    {
+     "start": "2027-01-13T18:00",
+     "end": "2027-01-13T22:00",
+     "facilities": "Multi-purpose Pool",
+     "reason": "Training",
+     "targets": [
+      "multi-purpose-pool"
+     ]
+    },
+    {
+     "start": "2027-01-15T07:30",
+     "end": "2027-01-15T17:00",
+     "facilities": "Main Pool , Multi-purpose Pool",
+     "reason": "School Swimming Gala",
+     "targets": [
+      "main-pool",
+      "multi-purpose-pool"
+     ]
+    },
+    {
+     "start": "2027-01-18T18:00",
+     "end": "2027-01-18T22:00",
+     "facilities": "Multi-purpose Pool",
+     "reason": "Training",
+     "targets": [
+      "multi-purpose-pool"
+     ]
+    },
+    {
+     "start": "2027-01-20T18:00",
+     "end": "2027-01-20T22:00",
+     "facilities": "Multi-purpose Pool",
+     "reason": "Training",
+     "targets": [
+      "multi-purpose-pool"
+     ]
+    },
+    {
+     "start": "2027-01-22T07:30",
+     "end": "2027-01-22T17:00",
+     "facilities": "Main Pool , Multi-purpose Pool",
+     "reason": "School Swimming Gala",
+     "targets": [
+      "main-pool",
+      "multi-purpose-pool"
+     ]
+    },
+    {
+     "start": "2027-01-25T18:00",
+     "end": "2027-01-25T22:00",
+     "facilities": "Multi-purpose Pool",
+     "reason": "Training",
+     "targets": [
+      "multi-purpose-pool"
+     ]
+    },
+    {
+     "start": "2027-01-27T18:00",
+     "end": "2027-01-27T22:00",
+     "facilities": "Multi-purpose Pool",
+     "reason": "Training",
+     "targets": [
+      "multi-purpose-pool"
+     ]
+    },
+    {
+     "start": "2027-01-28T13:00",
+     "end": "2027-01-28T22:00",
+     "facilities": "Main Pool , Multi-purpose Pool",
+     "reason": "Competition",
+     "targets": [
+      "main-pool",
+      "multi-purpose-pool"
+     ]
+    },
+    {
+     "start": "2027-01-29T13:00",
+     "end": "2027-01-29T22:00",
+     "facilities": "Main Pool , Multi-purpose Pool",
+     "reason": "Competition",
+     "targets": [
+      "main-pool",
+      "multi-purpose-pool"
+     ]
+    },
+    {
+     "start": "2027-01-30T06:30",
+     "end": "2027-01-30T22:00",
+     "facilities": "Main Pool , Multi-purpose Pool",
+     "reason": "Competition",
+     "targets": [
+      "main-pool",
+      "multi-purpose-pool"
+     ]
+    },
+    {
+     "start": "2027-01-31T06:30",
+     "end": "2027-01-31T22:00",
+     "facilities": "Main Pool , Multi-purpose Pool",
+     "reason": "Competition",
+     "targets": [
+      "main-pool",
       "multi-purpose-pool"
      ]
     }
