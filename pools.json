@@ -7180,7 +7180,17 @@
      "targets": null
     }
    ],
-   "closures": [],
+   "closures": [
+    {
+     "start": "2026-12-24T14:15",
+     "end": "2026-12-24T22:00",
+     "facilities": "Main Pool",
+     "reason": "Insufficient Lifeguard",
+     "targets": [
+      "main-pool"
+     ]
+    }
+   ],
    "url": "https://www.lcsd.gov.hk/clpss/en/webApp/Swimming.do?swpId=40",
    "id": "sun-yat-sen-memorial-park-swimming-pool",
    "session_days": null,
