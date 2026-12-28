@@ -120,15 +120,6 @@
    ],
    "closures": [
     {
-     "start": "2026-12-28T20:00",
-     "end": "2026-12-28T22:00",
-     "facilities": "Multi-purpose Pool",
-     "reason": "Training",
-     "targets": [
-      "multi-purpose-pool"
-     ]
-    },
-    {
      "start": "2026-12-30T18:00",
      "end": "2026-12-30T22:00",
      "facilities": "Multi-purpose Pool",
@@ -1065,17 +1056,7 @@
      ]
     }
    ],
-   "closures": [
-    {
-     "start": "2026-12-28T07:30",
-     "end": "2026-12-28T16:00",
-     "facilities": "Main pool",
-     "reason": "Competition",
-     "targets": [
-      "main-pool"
-     ]
-    }
-   ],
+   "closures": [],
    "url": "https://www.lcsd.gov.hk/clpss/en/webApp/Swimming.do?swpId=18",
    "id": "kwun-tong-swimming-pool",
    "session_days": null,
@@ -4945,6 +4926,24 @@
     {
      "start": "2027-09-18T07:30",
      "end": "2027-09-18T22:00",
+     "facilities": "Main Pool",
+     "reason": "Competition",
+     "targets": [
+      "main-pool"
+     ]
+    },
+    {
+     "start": "2027-10-10T07:30",
+     "end": "2027-10-10T21:00",
+     "facilities": "Main Pool",
+     "reason": "Competition",
+     "targets": [
+      "main-pool"
+     ]
+    },
+    {
+     "start": "2027-10-10T07:30",
+     "end": "2027-10-10T21:00",
      "facilities": "Main Pool",
      "reason": "Competition",
      "targets": [
