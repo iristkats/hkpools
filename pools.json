@@ -1,5 +1,5 @@
 {
- "snapshot_date": "2026-12-30",
+ "snapshot_date": "2026-12-31",
  "source": "LCSD Swimming.do pages + data.gov.hk facility-swimming-pools.json",
  "season": {
   "summer": "April - October",
@@ -119,15 +119,6 @@
     }
    ],
    "closures": [
-    {
-     "start": "2026-12-30T18:00",
-     "end": "2026-12-30T22:00",
-     "facilities": "Multi-purpose Pool",
-     "reason": "Training",
-     "targets": [
-      "multi-purpose-pool"
-     ]
-    },
     {
      "start": "2027-01-04T18:00",
      "end": "2027-01-04T22:00",
