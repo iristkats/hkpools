@@ -1,5 +1,5 @@
 {
- "snapshot_date": "2027-01-01",
+ "snapshot_date": "2027-01-02",
  "source": "LCSD Swimming.do pages + data.gov.hk facility-swimming-pools.json",
  "season": {
   "summer": "April - October",
@@ -7256,7 +7256,26 @@
      "targets": null
     }
    ],
-   "closures": [],
+   "closures": [
+    {
+     "start": "2027-01-02T06:30",
+     "end": "2027-01-02T07:00",
+     "facilities": "Main Pool",
+     "reason": "Insufficient Lifeguard",
+     "targets": [
+      "main-pool"
+     ]
+    },
+    {
+     "start": "2027-01-02T07:00",
+     "end": "2027-01-02T14:15",
+     "facilities": "Training Pool",
+     "reason": "Insufficient Lifeguard",
+     "targets": [
+      "training-pool"
+     ]
+    }
+   ],
    "url": "https://www.lcsd.gov.hk/clpss/en/webApp/Swimming.do?swpId=40",
    "id": "sun-yat-sen-memorial-park-swimming-pool",
    "session_days": null,
